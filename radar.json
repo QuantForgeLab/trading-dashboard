@@ -2,7 +2,7 @@
   "market": "BITCOIN",
   "symbol": "BTC-USD",
   "strategy": "Donchian 20/10",
-  "updated_utc": "2026-12-12T17:53:01.353545+00:00",
+  "updated_utc": "2026-12-12T18:14:38.901751+00:00",
   "candle_date": "2026-12-11",
   "last_close": 46930.45,
   "entry_level": 64478.36,
